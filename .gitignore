@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Dipendenze
+node_modules/
+vendor/
+
+# Build
+*.log
+*.cache
+/dist/
+
+# Sensibili
+.env
